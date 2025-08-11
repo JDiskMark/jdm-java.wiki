@@ -21,10 +21,10 @@ Here is a draft our a roadmap
 2. web/client: anonymous uploads - these we might need to control
     - https://github.com/jDiskMark/jdm-web/issues/4
     - https://github.com/jDiskMark/jdm-java/issues/67
-3. oath login w google
-    - https://github.com/jDiskMark/jdm-web/issues/5
-4. default benchmark profiles
+3. default benchmark profiles
     - https://github.com/jDiskMark/jdm-java/issues/42
+4. oath login w google
+    - https://github.com/jDiskMark/jdm-web/issues/5
 
 # 1.2.0 Export and Import
 - https://github.com/jDiskMark/jdm-java/issues/44 - export csv, json, xml
