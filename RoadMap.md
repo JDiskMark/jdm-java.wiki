@@ -42,6 +42,7 @@ Here is a draft our a roadmap
 - remaining life percentage
 
 # 1.4.0 Advanced Drive analysis
+- https://github.com/jDiskMark/jdm-java/issues/45
 - load multiple benchmarks
 - overlayed graphics
 - table comparison
