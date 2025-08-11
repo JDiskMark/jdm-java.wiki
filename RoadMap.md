@@ -1,7 +1,7 @@
 Here is a draft our a roadmap
 
-# 0.6.0 beta release
-- threading, iops, gui cleanup
+# 0.6.0 - threading, iops, gui cleanup
+- https://github.com/jDiskMark/jdm-java/releases/tag/v0.6.0
 
 # 1.0.0 Release
 1. macOS installer - https://github.com/jDiskMark/jdm-java/issues/16
