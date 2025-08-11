@@ -1,7 +1,9 @@
 # JDM Road Map (draft)
 
-# development release
 Here is a draft our a roadmap
+
+# 0.6.0 beta release
+- threading, iops, gui cleanup
 
 # 1.0 Release
 1. macOS installer
