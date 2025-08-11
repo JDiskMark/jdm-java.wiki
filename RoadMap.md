@@ -9,7 +9,7 @@ Here is a draft our a roadmap
 1. macOS installer
 2. debian installer
 3. fix gui presentation issues
-    - side margins
+    - #40 side margins
     - bottom progress bar
 4. persist IOPS, write sync
 5. user notes and update
