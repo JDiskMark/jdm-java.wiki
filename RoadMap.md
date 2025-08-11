@@ -17,7 +17,7 @@ Here is a draft our a roadmap
 ### Other potential features:
 - Experimental portal uploads - user must enable, controls to disable on back end
 
-# 1.1.0 Community Portal Release
+## 1.1.0 Community Portal Release
 1. web: user management
     - https://github.com/jDiskMark/jdm-web/issues/3
 2. web/client: anonymous uploads - these we might need to control
