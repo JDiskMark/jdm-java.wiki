@@ -1,3 +1,5 @@
+# Welcome to the jDiskMark Wiki!
+
 # jDiskMark: Your Cross-Platform Disk Benchmark
 
 <img alt="wiki-home-main-app-v0 6 0" src="https://github.com/user-attachments/assets/835c5f98-c5df-4517-8887-c363e93f9dfa" />
