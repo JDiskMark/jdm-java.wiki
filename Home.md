@@ -1,4 +1,4 @@
-jdiskmark is an cross platform disk benchmark tool and releases can be downloaded from [jdiskmark on sourceforge].(https://sourceforge.net/projects/jdiskmark/)
+jdiskmark is an cross platform disk benchmark tool and releases can be downloaded from [jdiskmark on sourceforge](https://sourceforge.net/projects/jdiskmark/).
 
 Features
 - Java cross-platform solution
