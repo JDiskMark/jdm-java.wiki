@@ -17,11 +17,11 @@ jdiskmark (jdm) is cross platform disk benchmark utility written in Java. It all
 - Input/Output Operations Per Second (IOPS)
 - Multi-threaded benchmarks
 
-## Releases 
+# Releases 
 
 Available at [jdiskmark on sourceforge](https://sourceforge.net/projects/jdiskmark/).
 
-## Notes
+# Notes
 - zip distributions require [java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html) as a prerequisite.
 - a standalone windows installer is available on sourceforge [jdiskmark-0.6.0.msi](https://sourceforge.net/projects/jdiskmark/files/jdiskmark-0.6.0.msi/download)
 - running with elevated privileges will allow jdiskmark to automatically clear the disk cache during a read and write benchmark.
