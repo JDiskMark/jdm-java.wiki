@@ -1,1 +1,21 @@
-Welcome to the jdm-java wiki!
+jdiskmark is an cross platform disk benchmark tool and releases can be downloaded from [jdiskmark on sourceforge].(https://sourceforge.net/projects/jdiskmark/)
+
+Features
+- Java cross-platform solution
+- Disk IO read/write performance
+- Drive access time
+- Graph of sample data and results
+- Adjustable block and sample size
+- Single or multi-file option
+- Sequential or random option
+- Detect drive model info
+- Save and manage benchmark data
+- Input/Output Operations Per Second (IOPS)
+- Multi-threaded benchmarks
+
+Please see the [user manual](https://sourceforge.net/projects/jdiskmark/) for an overview of how to use.
+
+notes:
+- zip distributions require [java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html) as a prerequisite.
+- a standalone windows installer is available on sourceforge [jdiskmark-0.6.0.msi](https://sourceforge.net/projects/jdiskmark/files/jdiskmark-0.6.0.msi/download)
+- running with elevated privileges will allow jdiskmark to automatically clear the disk cache during a read and write benchmark.
