@@ -1,6 +1,6 @@
 # jDiskMark: Your Cross-Platform Disk Benchmark
 
-<img alt="wiki-home-main-app-v0 6 0" src="https://github.com/user-attachments/assets/835c5f98-c5df-4517-8887-c363e93f9dfa" />
+<img alt="wiki-home-main-app-v0 6 0-16t" src="https://github.com/user-attachments/assets/ae0bafb5-15e9-49c1-8d24-47ab5633d031" />
 
 jDiskMark is a powerful and versatile disk benchmarking tool written in Java, designed to help you accurately measure the performance of your storage devices across different operating systems. Whether you're testing HDDs, SSDs, or network drives, jDiskMark provides reliable insights into your disk's read and write speeds.
 
