@@ -1,7 +1,7 @@
 
 # About
 
-jdiskmark (jdm) is cross platform disk benchmark utility written in Java. It allows you to measure a drive's read and write speed by creating and accessing data files at your chosen location. Results shown in an easy-to-understand graph, allowing clear characterization of storage device behavior. Tune a benchmark's number of threads, block sequence/size, sample size. Benchmarks are saved for historical analysis.
+jdiskmark (jdm) is cross platform disk benchmark utility written in Java. It allows you to measure a drive's read and write speed by creating and accessing data files at your chosen location. Results shown in an easy-to-understand graph, allowing characterization of storage device behavior. Benchmark options allow you to adjust the number of threads, blocks per sample, block sequence/size, sample size. Benchmarks are saved for historical analysis in an embedded database.
 
 ## Features
 - Java cross-platform solution
