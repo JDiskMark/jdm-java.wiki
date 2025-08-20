@@ -1,5 +1,3 @@
-# Privacy Policy for JDiskMark 0.6.0
-
 Last Updated: August 19, 2025
 
 This Privacy Policy describes how JDiskMark 0.6.0, a disk benchmarking software application, handles user data.
