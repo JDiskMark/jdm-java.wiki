@@ -50,6 +50,9 @@ Here is a draft our a roadmap
 - naming and labeling runs
 - date/timestamps
 
+# cluster performance
+- https://github.com/jDiskMark/jdm-java/issues/72
+
 # general diskmark.net
 - pydiskmark
 - diskmark.js
