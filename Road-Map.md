@@ -51,6 +51,7 @@ Here is a draft our a roadmap
 - date/timestamps
 
 # cluster performance
+- https://github.com/jDiskMark/jdm-java/issues/69
 - https://github.com/jDiskMark/jdm-java/issues/72
 
 # general diskmark.net
