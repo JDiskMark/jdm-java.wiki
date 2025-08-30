@@ -33,22 +33,24 @@ Here is a draft our a roadmap
 
 # 1.3.0 Harvest SMART information
 - https://github.com/jDiskMark/jdm-java/issues/11
-- total bytes written
-- wear leveling count
-- bad block count
-- ecc error rate
-- program fail count
-- smart error log
-- remaining life percentage
+- candidate fields
+  - total bytes written
+  - wear leveling count
+  - bad block count
+  - ecc error rate
+  - program fail count
+  - smart error log
+  - remaining life percentage
 
 # 1.4.0 Advanced Drive analysis
 - https://github.com/jDiskMark/jdm-java/issues/45
-- load multiple benchmarks
-- overlayed graphics
-- table comparison
-- filtering / selection
-- naming and labeling runs
-- date/timestamps
+- potential features
+  - load multiple benchmarks
+  - overlayed graphics
+  - table comparison
+  - filtering / selection
+  - naming and labeling runs
+  - date/timestamps
 
 # cluster performance
 - https://github.com/jDiskMark/jdm-java/issues/69
