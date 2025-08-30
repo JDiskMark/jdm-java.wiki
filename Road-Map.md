@@ -52,6 +52,10 @@ Here is a draft our a roadmap
   - naming and labeling runs
   - date/timestamps
 
+# peer benchmark modes
+- https://github.com/jDiskMark/jdm-java/issues/79
+- https://github.com/jDiskMark/jdm-java/issues/34
+
 # cluster performance
 - https://github.com/jDiskMark/jdm-java/issues/69
 - https://github.com/jDiskMark/jdm-java/issues/72
