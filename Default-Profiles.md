@@ -10,22 +10,22 @@ Proposed default profiles for the production release
 
 ## Quick Test
 
-<img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/61ac33f0-6b8c-4fdb-adf6-8327a93da1b3" />
+<img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/5ca184f9-6023-4e91-bb73-4130de75ccfe" />
 
 ## Max Sequential Speed
 
-<img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/5eca5673-d582-4a45-9ddd-24bdf0a9ef8e" />
+<img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/e19aa76e-d685-44c5-bdbe-933018fb485a" />
 
 ## Random 4K (T32)
 
-Alternatively I'm thinking to rename this to `Random 4K (T32)` as we don't have explicit control of queue.
+Updated from `Random 4K (Q32T1)` as we don't have explicit control of queue atm.
 
-<img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/cb14651e-a033-4c70-b5a5-eabbdfc59e1b" />
+<img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/846d34a3-4403-4709-8e2e-44d693e5fb21" />
 
 ## Random 4K (T1)
 
-<img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/9834394a-683e-4be6-8f99-0a538bd8bf00" />
+<img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/f50bb3e6-4f9d-4077-84e8-7adb85d6ffb0" />
 
 ## Max Write Stress (T4)
 
-<img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/2bc5c0d5-ca3b-49de-9205-8b7be030f1a8" />
+<img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/34f58a73-eff8-44f1-84c3-b41f1fd9de68" />
