@@ -18,6 +18,8 @@ Proposed default profiles for the production release
 
 ## Random 4K (Q32T1)
 
+Alternatively this could be Random 4K (T32) as we don't have explicit control of queue.
+
 <img width="895" height="615" alt="image" src="https://github.com/user-attachments/assets/cb14651e-a033-4c70-b5a5-eabbdfc59e1b" />
 
 ## Random 4K (Q1T1)
