@@ -7,7 +7,7 @@ JDiskMark is a powerful and versatile disk benchmarking tool written in Java, de
 # Key Features
 - **Cross-Platform Compatibility:** Run JDiskMark seamlessly on Windows, Linux, and macOS without platform-specific modifications.
 - **Intuitive User Interface:** A user-friendly interface makes it easy to configure benchmarks, visualize results, and analyze disk performance.
-- **Customizable Benchmarks:** Tailor tests to your specific needs by adjusting parameters like file size, block size, and test duration.
+- **Customizable Benchmarks:** Tailor tests to your specific needs by adjusting parameters like block size, sample size, sector alignment and number of threads.
 - **Detailed Results:** Get comprehensive reports including sequential and random read/write speeds, latency, and IOPS.
 
 # Get Started
