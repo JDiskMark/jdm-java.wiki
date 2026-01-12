@@ -14,8 +14,8 @@ JDiskMark is a powerful and versatile disk benchmarking tool written in Java, de
 
 ## Installation and Setup
 - Get the latest release from the [JDiskMark on sourceforge](https://sourceforge.net/projects/jdiskmark/).
-- zip distributions require [java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html) as a prerequisite.
-- a standalone windows installer is available on sourceforge [jdiskmark-0.6.0.msi](https://sourceforge.net/projects/jdiskmark/files/jdiskmark-0.6.0.msi/download)
+- zip distributions require [java 25](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html) as a prerequisite.
+- a standalone windows installer is available on sourceforge [jdiskmark-0.6.0.msi](https://sourceforge.net/projects/jdiskmark/files/jdiskmark-0.6.3.msi/download)
 
 ## Using JDiskMark
 - Simply execute the jar file (e.g., `java -jar jdiskmark.jar`) to launch JDiskMark.
