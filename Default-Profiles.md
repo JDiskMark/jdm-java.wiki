@@ -2,7 +2,7 @@ Proposed default profiles for the production release
 
 | Profile Name | Type | Order | #Threads | Samples | Blocks | Block Size |
 | ------------ | ---- | ----- | -------- | ------- | ------ | ---------- |
-| Quick Test | R&W | Sequential | 1 | 50 | 25 | 64 |
+| Quick Test | R&W | Sequential | 1 | 50 | 25 | 1024 |
 | Max Sequential Speed | R&W | Sequential | 1 | 100 | 200 | 1024 |
 | Random 4K (T32) | R&W | Random | 32 | 200 | 100 | 4 |
 | Random 4K (T1) | R&W | Random | 1 | 150 | 50 | 4 |
