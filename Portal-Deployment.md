@@ -1,5 +1,5 @@
 
-
+```mermaid
 graph LR
     subgraph Clients ["Local Client Apps"]
         WIN["java windows<br/>(derby db)"]
@@ -18,3 +18,4 @@ graph LR
     style WIN fill:#1a1a1a,stroke:#fff,color:#fff
     style LIN fill:#1a1a1a,stroke:#fff,color:#fff
     style MAC fill:#1a1a1a,stroke:#fff,color:#fff
+```
