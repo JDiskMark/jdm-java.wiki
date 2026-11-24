@@ -1,5 +1,3 @@
-# Storage & Peripheral Interface Speed Cheat Sheet
-
 A quick reference guide comparing raw signaling bandwidth, theoretical maximum throughput, and expected real-world transfer speeds across common USB, Thunderbolt, SATA, and PCIe/NVMe interfaces.
 
 > **Note on Units:** Interface ratings are marketed in **gigabits per second (Gbps)** using decimal math ($1\text{ GB/s} = 1,000\text{ MB/s}$). Operating systems like Windows report file transfers in binary **mebibytes per second (MiB/s)** while labeling them as "MB/s" ($1,000\text{ MB/s} \approx 953.67\text{ MiB/s}$).
